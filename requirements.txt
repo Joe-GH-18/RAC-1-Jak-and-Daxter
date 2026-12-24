@@ -1,0 +1,5 @@
+# For build.py, jakdata.py and the tools in tools/.
+capstone
+keystone-engine
+numpy
+pillow

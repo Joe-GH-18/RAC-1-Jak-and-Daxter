@@ -1,0 +1,16 @@
+# game data and what is made from it (never in git: SPEC 1)
+*.iso
+build/
+opengoal/
+*.elf
+# build.py --export puts Jak 1's data into the patch file: never share one
+patches/
+# tools and machine paths
+.venv/
+__pycache__/
+*.AppImage
+rc1_elf.path
+rpcs3.path
+rpcs3_eboot.path
+jak_iso.path
+.~lock.*
