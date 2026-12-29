@@ -6,6 +6,12 @@ in its PS3 HD version (**NPEA00385**) on RPCS3.
 **This is source code. There is no ready patch file:** you build the mod yourself, from your own
 discs. No game data is in this repository.
 
+[Video](https://www.youtube.com/watch?v=DFLJ8i9sl7s)
+
+| ![Jak on Kerwan, with bolts as Precursor orbs](docs/images/jak-kerwan.jpg) | ![Jak among Ratchet's enemies](docs/images/jak-hall.jpg) |
+|---|---|
+| Jak on Kerwan, with bolts as Precursor orbs | Jak among Ratchet's enemies |
+
 ## What it does
 
 - Jak's model, textures and animations replace Ratchet's, and Daxter rides along. Ratchet's weapons
